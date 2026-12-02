@@ -7,7 +7,8 @@
 Hi! I'm Lugh, welcome to my GitHub page. I love open source and am always striving to improve my skills. I am deeply involved in the field of system administration – DevOps, and I have a keen interest in operating systems and Low-level programming.
 
 - 🔭 I'm not currently working on anything, for the moment...😉
-- 🌱 I’m currently learning Zig.
+- 🐛 I’m currently learning Systems Programming.
+- ⚙️ My go-to programming languages right now: **C** and **Zig**.
 
 *« The street gives me images; books, worlds. Passing photographer, computer tinkerer, reader of science fiction and beyond. »*
 
